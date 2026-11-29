@@ -4,7 +4,7 @@ The issue was that digital audio workstations lack efficient chopping, time stre
 The project is a step sequencer implementing a timer, boolean logic, a graphical interface, and audio files that allow the user to place notes for three tracks kick, snare, and hi-hat. The interface consists of 32 clickable nodes for each of the three tracks with a pause/play button, a restart button, and a tempo field. It is coded in java and has an audio engine, timing clock, playback logic, and looping behind the scenes that make it function.
 The tools used are java, javaFX, objects, git, GitHub.
 This is a functional Daw with minimal features.
-Roadmap
+Roadmap:
 [x] Import java.io.file, java.io.IOException, and javax.sound.sampled.* in AudioEngine class
 [x] Create Audio Engine methods and constructor
 [x] Load clap file
@@ -19,7 +19,7 @@ Roadmap
 [x] Save kick and hi-hat sounds to samples folder
 [x] Create Files, Audio Engines, Patterns, a pattern array and The Screen in main to launch the program
 Instructions:
-1. Open terminal and clone repository with git clone https://github.com/yourusername/DAW-Skeleton.git
+1. Open terminal and clone repository with git clone https://github.com/PutemOnnaPoster/DAW-Skeleton.git
 2. Launch IntelliJ Idea click open, locate the repository, and open it
 3. Install JavaFX SDK 27.0.1 from https://gluonhq.com/products/javafx/
 4. Extract it to a folder like C:\JavaFX\javafx-sdk-27.0.1
@@ -31,4 +31,5 @@ Instructions:
 9. Add --module-path "C:\JavaFX\javafx-sdk-27.0.1\lib" --add-modules javafx.controls,javafx.fxml to the first editable text box.
 10. You are now all set to run Main.java
 
+Demo:
 https://youtu.be/alFxxbj0y3M
