@@ -21,17 +21,18 @@ This is a functional Daw with minimal features.
 - [x] Save kick and hi-hat sounds to samples folder
 - [x] Create Files, Audio Engines, Patterns, a pattern array and The Screen in main to launch the program
 - Instructions:
-1. Open terminal and clone repository with git clone https://github.com/PutemOnnaPoster/DAW-Skeleton.git
-2. Launch IntelliJ Idea click open, locate the repository, and open it
-3. Install JavaFX SDK 27.0.1 from https://gluonhq.com/products/javafx/
-4. Extract it to a folder like C:\JavaFX\javafx-sdk-27.0.1
-5. Open File, project strucure, and libraries
-6. Add C:\JavaFX\javafx-sdk-27.0.1 as a library and apply changes
+1. Install IntelliJ idea if it is not already on your computer and launch it
+2. Click clone repository, paste this URL into the field https://github.com/PutemOnnaPoster/DAW-Skeleton.git and click clone
+3. This should open up a new project with the code for the DAW inside
+4. Install JavaFX SDK 27.0.1 from https://gluonhq.com/products/javafx/
+5. Extract it to a folder like C:\JavaFX\javafx-sdk-27.0.1
+6. Open File, project strucure, and libraries
+7. Add C:\JavaFX\javafx-sdk-27.0.1 as a library and apply changes
 - To configure VM options:
-7. open the drop down next to the run button while on the screen class
-8. Select Edit Configurations
-9. Add --module-path "C:\JavaFX\javafx-sdk-27.0.1\lib" --add-modules javafx.controls,javafx.fxml to the first editable text box.
-10. You are now all set to run Main.java
+8. open the drop down next to the run button while on the screen class
+9. Select Edit Configurations
+10. Add --module-path "C:\JavaFX\javafx-sdk-27.0.1\lib" --add-modules javafx.controls,javafx.fxml to the first editable text box.
+1. You are now all set to run Main.java and experiment with the project
 
 - Demo:
 https://youtu.be/alFxxbj0y3M
