@@ -31,6 +31,7 @@ public class Pattern {
     public void reset() {
         currentStep = 0;
     }
+    // toggle instead of if active  then deactivate and vice versa for simplicity
     public void toggleStep(int step) {
         steps[step] = !steps[step];
     }
@@ -40,7 +41,7 @@ public class Pattern {
             sound.playSound();
         }
         currentStep++;
-
+        // loops to beginning
         if (currentStep == 32) {
             currentStep = 0;
         }

@@ -31,14 +31,14 @@ public class Screen extends Application {
     @Override
     public void start(Stage stage) {
 
-
+            // The container for the GUI elements
             Pane root = new Pane();
             TextField bpmField = new TextField();
 
             bpmField.setText(String.valueOf(patterns[0].getBpm()));
             bpmField.setLayoutX(60);
             root.getChildren().add(bpmField);
-
+            // bpm changer using lambda that runs on enter
             bpmField.setOnAction(e -> {
                 try {
                     int bpm = Integer.parseInt(bpmField.getText());
@@ -108,13 +108,13 @@ public class Screen extends Application {
 
             }
         }
-
+        // uses components of the pane, sets a size for the GUI, names it, and displays it
         Scene scene = new Scene(root, 800, 200);
         stage.setTitle("REDUCTION");
         stage.setScene(scene);
 
         stage.show();
-
+        // steps through the nodes for all tracks based on bpm
         AnimationTimer timer = new AnimationTimer() {
             private long lastUpdate = 0;
 
@@ -134,6 +134,7 @@ public class Screen extends Application {
 
         timer.start();
     }
+    // method that recolors nodes based on their state
     public void refresh() {
         for (int track = 0; track < patterns.length; track++) {
             Pattern pattern = patterns[track];
